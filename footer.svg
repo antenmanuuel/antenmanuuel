@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90">
+  <defs>
+    <linearGradient id="fg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#5B9BD5"/><stop offset="100%" stop-color="#D3E3F4"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="90" rx="14"/></clipPath>
+    <style>
+      .w { animation: drift 12s linear infinite; }
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <path class="w" fill="url(#fg)"
+      d="M0 40 Q150 10 300 40 T600 40 T900 40 T1200 40 T1500 40 T1800 40 V90 H0 Z"/>
+  </g>
+</svg>
