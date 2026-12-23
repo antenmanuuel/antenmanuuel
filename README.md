@@ -100,11 +100,11 @@ I tune Oracle SQL, stored procedures and JDBC data access. That work cut reporti
 
 ### `05` / recently shipped
 
-> **🏠 [AI Flooring Platform](https://github.com/antenmanuuel/ai-flooring-business-platform)**: a full-stack platform for a flooring business. Clients request quotes and track installs; the owner runs quoting, scheduling and billing. React, Spring Boot and MySQL, plus a Python RAG assistant (LangChain, ChromaDB, Claude). It has 280+ tests and runs on Docker with CI.
+> **🏠 [FloorWise AI](https://github.com/antenmanuuel/floorwise-ai)**: an AI-powered platform for flooring sales and installation businesses. Clients request quotes and track installs; the owner runs quoting, scheduling and billing. React, Spring Boot and MySQL, plus two RAG assistants in Python (LangChain, ChromaDB, Claude) that answer from the business's guides and each user's own data. It has 280+ tests and runs on Docker with CI.
 >
 > **🔍 [BERT Attention Visualizer](https://github.com/Team-Lasso/bert-attention-visualizer)**: see what transformer models pay attention to, with raw, rollout and flow-based views, token masking and word replacement.
 >
-> **🅿️ [ParkWise](https://github.com/antenmanuuel/p4sbu-sbu11)**: campus parking with reservations, navigation and Stripe payments. It finds the shortest path across 30+ zones with Dijkstra's algorithm on a Haversine-weighted graph.
+> **🅿️ [ParkWise](https://github.com/antenmanuuel/parkwise)**: campus parking with reservations, navigation and Stripe payments. It finds the shortest path across 30+ zones with Dijkstra's algorithm on a Haversine-weighted graph.
 
 <div align="center">
 
